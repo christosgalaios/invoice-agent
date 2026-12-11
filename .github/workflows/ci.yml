@@ -1,0 +1,32 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  eval:
+    # No Azure key in CI. Replay feeds the recorded Azure responses through the real grounding,
+    # parsing, checks and sheet writer, then scores the workbook against the golden set.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r invoice-agent/src/requirements.txt
+      - name: Fault injection (breaks correct answers on purpose; every fault must be flagged)
+        run: python golden/tools/fault_injection.py
+      - name: Replay run and golden-set score (gate: 100% fields, 100% flag recall)
+        working-directory: invoice-agent/src
+        run: |
+          python -m chain.run --replay ../../files ../../template.xlsx ../../output/a
+          python ../../golden/tools/score.py ../../golden ../../output/a/run-*.json --gate
+      - name: Same inputs, same workbook
+        working-directory: invoice-agent/src
+        run: |
+          python -m chain.run --replay ../../files ../../template.xlsx ../../output/b
+          python ../../golden/tools/compare_workbooks.py ../../output/a/invoices-*.xlsx ../../output/b/invoices-*.xlsx
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose build
