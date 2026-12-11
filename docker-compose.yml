@@ -1,0 +1,24 @@
+services:
+  agent:
+    build: { context: ., dockerfile: invoice-agent/Dockerfile }
+    environment:
+      HOST: 0.0.0.0
+      PORT: 3978
+      # The Playground is a local test client, so the agent accepts it without a bot registration.
+      CONNECTIONS__SERVICE_CONNECTION__SETTINGS__ANONYMOUS_ALLOWED: "True"
+      # Your own Azure OpenAI resource. Leave these empty to run in replay mode (no key, no cost).
+      AZURE_OPENAI_ENDPOINT: ${AZURE_OPENAI_ENDPOINT:-}
+      AZURE_OPENAI_API_KEY: ${AZURE_OPENAI_API_KEY:-}
+      AZURE_OPENAI_DEPLOYMENT: ${AZURE_OPENAI_DEPLOYMENT:-}
+      AZURE_OPENAI_API_VERSION: ${AZURE_OPENAI_API_VERSION:-}
+    volumes:
+      # Drop PDFs here to process your own; workbooks appear in ./output on your machine.
+      - ./files:/app/files:ro
+      - ./output:/app/output
+    # Loopback only: the agent has no sign-in when run this way, so it is not offered to the network.
+    # 56150 is the playground's port: the playground runs in this container's network namespace.
+    ports: ["127.0.0.1:3978:3978", "127.0.0.1:56150:56150"]
+  playground:
+    build: { context: playground }
+    depends_on: [agent]
+    network_mode: "service:agent"
