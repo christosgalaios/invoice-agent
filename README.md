@@ -12,9 +12,9 @@ Built for a working session with assimil8. The client is a made-up food manufact
 
 ## Demo
 
-[`docs/demo/invoice-agent-demo.mp4`](docs/demo/invoice-agent-demo.mp4)
+https://github.com/user-attachments/assets/42122caa-df52-4e2d-8d9a-2d81bff66508
 
-About two minutes, captioned, no sound, recorded from the running Docker stack. It shows a live run on Azure OpenAI in the Agents Playground, the workbook read back from disk, the audit trail for one line, the evals, and the no-key replay mode. The wait for the live run is shown at 4x speed. The captions are also in [`invoice-agent-demo.srt`](docs/demo/invoice-agent-demo.srt).
+About two minutes, captioned, no sound, recorded from the running Docker stack. It shows a live run on Azure OpenAI in the Agents Playground, the workbook read back from disk, the audit trail for one line, the evals, and the no-key replay mode. The wait for the live run is shown at 4x speed. If the player does not load, the file is [`docs/demo/invoice-agent-demo.mp4`](docs/demo/invoice-agent-demo.mp4). The captions are also in [`invoice-agent-demo.srt`](docs/demo/invoice-agent-demo.srt).
 
 ![The Agents Playground showing the agent's summary of a live run: 12 invoices, 49 product lines, 10 documents that need a person, each with its reason](docs/screenshots/01-summary.png)
 
