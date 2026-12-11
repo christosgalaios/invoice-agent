@@ -1,7 +1,7 @@
 {
   "not_an_invoice": {
     "date": "2026-12-11",
-    "source": "the client (the hiring manager, answering as the client)",
+    "source": "the client (assimil8, answering for Brightwell Foods)",
     "ruling": "claims cannot be processed; it has to be an invoice, so a claim goes to a person",
     "files": ["invoice-03.pdf", "invoice-10.pdf"],
     "keyed_by": "a person, from the client's answer; the files are the two Orchard Lane documents headed 'Claim for promotional support'"

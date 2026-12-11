@@ -12,7 +12,7 @@ The full brief is in `brief.md`. The milestones are in `PLAN.md`.
 - **The ATK agent** (`invoice-agent/src/agent.py`): `run`, `last`, `help`. Replay mode when no key is set. The batch runs in the background and the summary arrives as a proactive message.
 - **Docker:** `docker compose up --build` starts the agent and the Agents Playground (shared network namespace; http://127.0.0.1:56150). Root `.env` makes it live.
 - **Proof:** `golden/tools/score.py --gate`, `fault_injection.py`, `compare_workbooks.py`. CI runs them on replay; gitleaks runs in CI and as a pre-commit hook.
-- **Git:** the repository is `christosgalaios/invoice-agent`. `brief.md` and `PLAN.md` are interview notes and stay untracked.
+- **Git:** the repository is `christosgalaios/invoice-agent`. `brief.md` and `PLAN.md` are working-session notes and stay untracked.
 
 ## Stack (fixed by the client)
 

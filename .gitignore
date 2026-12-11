@@ -17,6 +17,6 @@ invoice-agent/appPackage/build/
 invoice-agent/.deployment/
 *.log
 
-# Interview working notes, kept out of the repository
+# Working-session notes, kept out of the repository
 brief.md
 PLAN.md
