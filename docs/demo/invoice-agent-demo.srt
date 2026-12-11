@@ -1,0 +1,55 @@
+1
+00:00:05,030 --> 00:00:17,424
+One command starts two containers: the agent, and the Microsoft 365 Agents Playground, the Teams test client from the Agents Toolkit. Your own Azure key stays in the agent.
+
+2
+00:00:17,424 --> 00:00:24,394
+The agent greets you with its commands and its mode. A key is set, so Azure OpenAI will read each invoice.
+
+3
+00:00:24,394 --> 00:00:34,556
+Type run. The agent answers at once and works in the background: 12 PDFs, one Azure call each.
+
+4
+00:00:34,556 --> 00:00:41,596
+The summary comes back as a new message. 10 of the 12 documents need a person, each with a plain reason. Waiting shown at 4x.
+
+5
+00:00:41,596 --> 00:00:48,111
+Two are claims, not invoices. The client can only pay invoices, so claims go to a person.
+
+6
+00:00:48,111 --> 00:00:55,622
+The same charge on two invoices: same retailer, promotion, product and dates. Tidewell also bills that line at two different rates.
+
+7
+00:00:55,622 --> 00:01:02,626
+Two layouts print no currency at all, so none is assumed. Every amount was read back from the workbook and matched to the penny.
+
+8
+00:01:02,626 --> 00:01:10,671
+The workbook, read back from disk: a copy of the finance template, one row per product line. Lines from flagged documents are marked Check.
+
+9
+00:01:10,671 --> 00:01:19,191
+Needs a person: the reason, what the lines add up to, and what the document says. The Correction column is left for a person to type.
+
+10
+00:01:19,191 --> 00:01:28,210
+Every value traces back: the strings the model copied, the PDF text they were checked against, and the deployment, API version and prompt version.
+
+11
+00:01:28,210 --> 00:01:35,218
+This run scored against the golden set: every field matches, and every document that needs a person was flagged.
+
+12
+00:01:35,218 --> 00:01:42,223
+Fault injection breaks correct answers on purpose: invented amounts, skipped lines, misread totals. Every fault raises a flag.
+
+13
+00:01:42,223 --> 00:01:49,238
+Replaying the recorded Azure responses gives the same workbook, cell for cell. CI runs this on every commit, with no key.
+
+14
+00:01:49,238 --> 00:02:03,054
+No key? The same stack runs in replay mode: recorded Azure responses, the real checks and a real workbook, at no cost.
