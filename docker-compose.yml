@@ -11,6 +11,8 @@ services:
       AZURE_OPENAI_API_KEY: ${AZURE_OPENAI_API_KEY:-}
       AZURE_OPENAI_DEPLOYMENT: ${AZURE_OPENAI_DEPLOYMENT:-}
       AZURE_OPENAI_API_VERSION: ${AZURE_OPENAI_API_VERSION:-}
+      ALLOWED_TENANT_IDS: ${ALLOWED_TENANT_IDS:-}
+      ALLOWED_USER_IDS: ${ALLOWED_USER_IDS:-}
     volumes:
       # Drop PDFs here to process your own; workbooks appear in ./output on your machine.
       - ./files:/app/files:ro

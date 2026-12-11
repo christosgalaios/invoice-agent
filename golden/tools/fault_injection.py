@@ -18,7 +18,8 @@ sys.path.insert(0, str(ROOT / "invoice-agent" / "src"))
 
 import tempfile  # noqa: E402
 
-from chain import checks, ledger, model  # noqa: E402
+from chain import checks, ledger, model, sheet  # noqa: E402
+import openpyxl  # noqa: E402
 
 
 def base_answer(golden: dict) -> dict:
@@ -154,7 +155,22 @@ def main() -> None:
             failures += not ok
             print(f"{'PASS' if ok else 'FAIL'} earlier run, {name}: flags {sorted(codes) or 'none'}")
 
-    print(f"\nfaults injected: {tried + 1 + len(cases)}  failures: {failures}")
+    # A document whose text starts with '=' must land in the sheet as text, never as a formula.
+    hostile = checks.build(base_answer(g), text)
+    hostile.update(file="=HYPERLINK(\"http://example.invalid\",\"x\").pdf", sha256="h9")
+    hostile["lines"][0]["product"] = "=1+1"
+    hostile["flags"].append({"code": "test", "reason": "=2+2"})
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp) / "t.xlsx"
+        sheet.write(ROOT / "template.xlsx", out, [hostile])
+        wb = openpyxl.load_workbook(out)
+        cells = [c for ws in wb.worksheets for row in ws.iter_rows(min_row=2) for c in row
+                 if isinstance(c.value, str) and c.value.startswith("=")]
+        ok = len(cells) == 3 and all(c.data_type == "s" for c in cells)
+    failures += not ok
+    print(f"{'PASS' if ok else 'FAIL'} text that starts with '=' is written as text, not a formula: {len(cells)} cells checked")
+
+    print(f"\nfaults injected: {tried + 2 + len(cases)}  failures: {failures}")
     sys.exit(1 if failures else 0)
 
 

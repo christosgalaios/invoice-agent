@@ -21,6 +21,10 @@ class Config:
         self.template = Path(env.get("INVOICE_TEMPLATE") or DEFAULT_TEMPLATE)
         self.output = Path(env.get("INVOICE_OUTPUT") or DEFAULT_OUT_DIR)
         self.replay_dir = DEFAULT_REPLAY_DIR
+        # Required for a Teams deployment: the client's tenant ID, and the Entra object IDs of
+        # the finance users. Comma-separated. Empty means no restriction (local use only).
+        self.allowed_tenants = {t.strip() for t in env.get("ALLOWED_TENANT_IDS", "").split(",") if t.strip()}
+        self.allowed_users = {u.strip() for u in env.get("ALLOWED_USER_IDS", "").split(",") if u.strip()}
         has_key = all(env.get(n) for n in ("AZURE_OPENAI_ENDPOINT", "AZURE_OPENAI_API_KEY"))
         has_deployment = bool(env.get("AZURE_OPENAI_DEPLOYMENT") or env.get("AZURE_OPENAI_DEPLOYMENT_NAME"))
         self.live = has_key and has_deployment

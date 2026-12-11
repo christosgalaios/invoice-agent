@@ -63,7 +63,20 @@ HELP = (
 )
 
 _running = False  # set before the background task starts, so a second "run" cannot slip in
-_last_summary: str | None = None
+_last_summary: dict[str, str] = {}  # per conversation, so one chat never sees another's results
+
+
+def _allowed(context: TurnContext) -> bool:
+    """In Teams, only the client's tenant and the named users may use the agent.
+    Both lists are empty when run locally in the Playground, which is bound to 127.0.0.1."""
+    activity = context.activity
+    tenant = getattr(activity.conversation, "tenant_id", None)
+    user = getattr(activity.from_property, "aad_object_id", None)
+    if config.allowed_tenants and tenant not in config.allowed_tenants:
+        return False
+    if config.allowed_users and user not in config.allowed_users:
+        return False
+    return True
 
 
 def _shown(path: Path) -> str:
@@ -104,7 +117,7 @@ _background: set[asyncio.Task] = set()
 async def _run_and_report(context: TurnContext) -> None:
     """Run the batch off the request, then post the result back into the conversation.
     The channel gets its answer at once; a batch takes about a minute."""
-    global _last_summary, _running
+    global _running
     reference = context.activity.get_conversation_reference()
     try:
         summary = await asyncio.to_thread(
@@ -112,7 +125,7 @@ async def _run_and_report(context: TurnContext) -> None:
             None if config.live else config.replay_dir,
         )
         message = format_summary(summary)
-        _last_summary = message
+        _last_summary[context.activity.conversation.id] = message
     except Exception as exc:  # e.g. the template headers changed (B7) or a read-back mismatch
         traceback.print_exc()
         message = f"The run stopped. Check the output folder before using any workbook: {type(exc).__name__}: {exc}"
@@ -131,6 +144,9 @@ async def _run_and_report(context: TurnContext) -> None:
 async def on_message(context: TurnContext, _state: TurnState):
     global _running
     command = (context.activity.text or "").strip().lower()
+    if not _allowed(context):
+        await context.send_activity("You are not on the list of people who can use this agent.")
+        return
 
     if command == "run":
         if _running:
@@ -149,7 +165,9 @@ async def on_message(context: TurnContext, _state: TurnState):
         return
 
     if command == "last":
-        await context.send_activity(_last_summary or "No run yet in this session. Type **run**.")
+        await context.send_activity(
+            _last_summary.get(context.activity.conversation.id) or "No run yet in this conversation. Type **run**."
+        )
         return
 
     await context.send_activity(HELP.format(inbox=config.inbox, mode=config.mode_note))

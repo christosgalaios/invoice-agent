@@ -50,7 +50,7 @@ python -m chain.run --replay                           # no key: recorded respon
 python -m chain.run --env ../../.env                   # your key: live
 ```
 
-**In Teams:** open `invoice-agent/` in VS Code with the Agents Toolkit and press F5 ("Debug in Microsoft 365 Agents Playground"), or provision it to your own tenant with the toolkit. `m365agents.yml` and `infra/` are the toolkit's standard bot registration.
+**In Teams:** open `invoice-agent/` in VS Code with the Agents Toolkit and press F5 ("Debug in Microsoft 365 Agents Playground"), or provision it to your own tenant with the toolkit. `m365agents.yml` and `infra/` are the toolkit's standard bot registration. Before you deploy, set `ALLOWED_TENANT_IDS` and `ALLOWED_USER_IDS`: the agent then answers only the client's tenant and the named finance users. Each conversation sees only its own results.
 
 ## How it works
 
@@ -93,7 +93,7 @@ The golden set in `golden/` holds the expected strings, parsed values and flags 
 | **Flag recall** (headline): of the documents a person must see, how many were flagged | **10 / 10** |
 | Flag precision: of the documents flagged, how many should be | 10 / 10 |
 | Same inputs, same workbook, compared cell by cell | 0 differences across 3 live runs on 11 December, and between the latest live run and a replay run |
-| Fault injection: correct answers broken on purpose, each fault must raise a flag | 88 faults, 0 missed |
+| Fault injection: correct answers broken on purpose, each fault must raise a flag | 89 faults, 0 missed |
 
 ```
 python golden/tools/score.py golden output/run-<stamp>.json --gate   # fails unless 100% fields and 100% recall
@@ -121,5 +121,7 @@ The full list is in [`docs/known-gaps.md`](docs/known-gaps.md). In short: late c
 | `docs/` | ADRs, known gaps, the demo video and screenshots |
 | `CLAUDE.md` | The rules the AI coding assistant worked under during the build, including the pipeline invariants |
 | `docker-compose.yml`, `playground/` | The out-of-the-box stack |
+
+**Spreadsheet safety.** Text copied from a document is stored in the workbook as text, never as a formula, even when it starts with `=`. Fault injection checks this.
 
 **Secrets.** No key is in the repository, and each user brings their own. `.env` and the toolkit's `env/*.user` files are gitignored. gitleaks runs in CI on every push, and as a pre-commit hook once you run `git config core.hooksPath .githooks`.

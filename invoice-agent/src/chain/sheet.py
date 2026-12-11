@@ -18,6 +18,14 @@ DATE_FORMAT = "dd/mm/yyyy"
 CENT = Decimal("0.01")
 
 
+def _as_text(ws, row: int) -> None:
+    """Text copied from a document is stored as text, never as a formula. openpyxl turns a
+    string that starts with '=' into a formula; this sets it back. The value is unchanged."""
+    for cell in ws[row]:
+        if isinstance(cell.value, str):
+            cell.data_type = "s"
+
+
 def _assert_headers(wb) -> None:
     for tab, expected in HEADERS.items():
         if tab not in wb.sheetnames:
@@ -46,6 +54,7 @@ def write(template: Path, out_path: Path, results: list[dict]) -> list[tuple]:
                 line["units"], line["amount"], "Check" if needs_person else None,
             ])
             row = lines_ws.max_row
+            _as_text(lines_ws, row)
             for col in (3, 6, 7):
                 lines_ws.cell(row, col).number_format = DATE_FORMAT
             lines_ws.cell(row, 9).number_format = MONEY_FORMAT
@@ -58,6 +67,7 @@ def write(template: Path, out_path: Path, results: list[dict]) -> list[tuple]:
                 len(res.get("lines", [])), res.get("lines_add_up_to"), res.get("net_total"), None,
             ])
             row = person_ws.max_row
+            _as_text(person_ws, row)
             for col, value in ((6, res.get("lines_add_up_to")), (7, res.get("net_total"))):
                 person_ws.cell(row, col).number_format = MONEY_FORMAT
                 if value is not None:
