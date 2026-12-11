@@ -13,14 +13,14 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r invoice-agent/src/requirements.txt
-      - name: Fault injection (breaks correct answers on purpose; every fault must be flagged)
+      - name: "Fault injection: break correct answers on purpose, every fault must be flagged"
         run: python golden/tools/fault_injection.py
-      - name: Replay run and golden-set score (gate: 100% fields, 100% flag recall)
+      - name: "Replay run, scored against the golden set with the gate (100% fields, 100% flag recall)"
         working-directory: invoice-agent/src
         run: |
           python -m chain.run --replay ../../files ../../template.xlsx ../../output/a
           python ../../golden/tools/score.py ../../golden ../../output/a/run-*.json --gate
-      - name: Same inputs, same workbook
+      - name: "Same inputs, same workbook"
         working-directory: invoice-agent/src
         run: |
           python -m chain.run --replay ../../files ../../template.xlsx ../../output/b
