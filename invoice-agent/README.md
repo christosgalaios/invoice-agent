@@ -1,0 +1,79 @@
+# Invoice Agent: the Agents Toolkit project
+
+This folder is the Microsoft 365 Agents Toolkit project. The repository README (`../README.md`) is the overview, and covers Docker, keys and evals.
+
+## Use it from VS Code
+
+1. Open this folder in VS Code with the Agents Toolkit and press F5 ("Debug in Microsoft 365 Agents Playground").
+2. Type `run`. The agent reads every PDF in `INVOICE_INBOX` (default `../files`), writes a new copy of `../template.xlsx` to `../output/`, and replies with what it read and which documents need a person.
+3. `last` repeats the last summary. `help` lists the commands and the mode (live with a key, replay without).
+
+## How it works
+
+PDF text (pypdf) -> Azure OpenAI copies fields as strings, strict JSON schema -> Python grounding check (every string must be in the PDF text) -> Python parses money as Decimal and dates with named formats -> Python checks (sums, VAT, units x rate, duplicates, double claims, nulls) -> openpyxl writes a copy of the template and reads every amount back.
+
+The model never calculates or decides. Every check flags and never corrects.
+
+---
+
+## Template notes (from the toolkit)
+
+This app template is built on top of [Microsoft 365 Agents SDK](https://aka.ms/m365sdkdocs).
+This template showcases a custom engine agent app that connects to your own LLM and responds to user questions like an AI assistant. This enables your users to talk with the AI assistant in Teams to find information.
+
+## Get started with the template
+
+> **Prerequisites**
+>
+> To run the template in your local dev machine, you will need:
+>
+> - [Python](https://www.python.org/), version 3.8 to 3.11.
+> - [Python extension](https://code.visualstudio.com/docs/languages/python), version v2024.0.1 or higher.
+> - [Microsoft 365 Agents Toolkit Visual Studio Code Extension](https://aka.ms/teams-toolkit) latest version or [Microsoft 365 Agents Toolkit CLI](https://aka.ms/teams-toolkit-cli).
+> - An account with [Azure OpenAI](https://aka.ms/oai/access).
+> - A [Microsoft 365 account for development](https://docs.microsoft.com/microsoftteams/platform/toolkit/accounts).
+
+### Configurations
+1. Open the command box and enter `Python: Create Environment` to create and activate your desired virtual environment. Remember to select `src/requirements.txt` as dependencies to install when creating the virtual environment.
+1. In file *env/.env.local.user*, fill in your Azure OpenAI key `SECRET_AZURE_OPENAI_API_KEY`, deployment name `AZURE_OPENAI_DEPLOYMENT_NAME` and endpoint `AZURE_OPENAI_ENDPOINT`.
+
+### Conversation with agent
+1. Select the Microsoft 365 Agents Toolkit icon on the left in the VS Code toolbar.
+1. In the Account section, sign in with your [Microsoft 365 account](https://docs.microsoft.com/microsoftteams/platform/toolkit/accounts) if you haven't already.
+1. Press F5 to start debugging which launches your app in Teams using a web browser. Select `Debug in Teams (Edge)` or `Debug in Teams (Chrome)`.
+1. When Teams launches in the browser, select the Add button in the dialog to install your app to Teams.
+1. You will receive a welcome message from the agent, or send any message to get a response.
+
+**Congratulations**! You are running an application that can now interact with users in Teams:
+
+> For local debugging using Microsoft 365 Agents Toolkit CLI, you need to do some extra steps described in [Set up your Microsoft 365 Agents Toolkit CLI for local debugging](https://aka.ms/teamsfx-cli-debugging).
+
+![ai chat agent](https://user-images.githubusercontent.com/7642967/258726187-8306610b-579e-4301-872b-1b5e85141eff.png)
+
+## What's included in the template
+
+| Folder       | Contents                                            |
+| - | - |
+| `.vscode/`   | VS Code files for debugging                         |
+| `appPackage/` | Templates for the Teams application manifest        |
+| `env/`       | Environment files                                   |
+| `infra/`     | Templates for provisioning Azure resources          |
+| `src/`       | The source code for the application                 |
+
+The following files can be customized and demonstrate an example implementation to get you started.
+
+| File                                 | Contents                                           |
+| - | - |
+|`src/agent.py`| Handles the agent app logic, built with Microsoft 365 Agents SDK.|
+|`src/config.py`| Defines the environment variables.|
+|`src/app.py`| Hosts the agent using aiohttp|
+
+
+## Additional information and references
+
+- [Microsoft 365 Agents Toolkit Documentations](https://docs.microsoft.com/microsoftteams/platform/toolkit/teams-toolkit-fundamentals)
+- [Microsoft 365 Agents Toolkit CLI](https://aka.ms/teamsfx-toolkit-cli)
+- [Microsoft 365 Agents Toolkit Samples](https://github.com/OfficeDev/TeamsFx-Samples)
+- [Microsoft 365 Agents SDK](https://github.com/microsoft/Agents)
+- [Microsoft 365 Agents for Python](https://github.com/microsoft/Agents-for-python)
+- [Microsoft 365 Agents SDK QuickStart](https://github.com/microsoft/Agents/tree/main/samples/python/quickstart)
