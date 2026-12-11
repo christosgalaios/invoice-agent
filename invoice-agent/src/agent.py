@@ -67,8 +67,11 @@ _last_summary: dict[str, str] = {}  # per conversation, so one chat never sees a
 
 
 def _allowed(context: TurnContext) -> bool:
-    """In Teams, only the client's tenant and the named users may use the agent.
-    Both lists are empty when run locally in the Playground, which is bound to 127.0.0.1."""
+    """In Teams, only the client's tenant and the named users may use the agent. Fails closed:
+    a registered bot with either list empty answers nobody. Locally, with no bot credentials,
+    the lists may be empty; the Docker ports are bound to 127.0.0.1."""
+    if config.registered and not (config.allowed_tenants and config.allowed_users):
+        return False
     activity = context.activity
     tenant = getattr(activity.conversation, "tenant_id", None)
     user = getattr(activity.from_property, "aad_object_id", None)
@@ -145,7 +148,8 @@ async def on_message(context: TurnContext, _state: TurnState):
     global _running
     command = (context.activity.text or "").strip().lower()
     if not _allowed(context):
-        await context.send_activity("You are not on the list of people who can use this agent.")
+        await context.send_activity("You are not on the list of people who can use this agent. "
+                                    "An administrator sets ALLOWED_TENANT_IDS and ALLOWED_USER_IDS.")
         return
 
     if command == "run":

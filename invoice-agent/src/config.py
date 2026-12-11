@@ -25,6 +25,9 @@ class Config:
         # the finance users. Comma-separated. Empty means no restriction (local use only).
         self.allowed_tenants = {t.strip() for t in env.get("ALLOWED_TENANT_IDS", "").split(",") if t.strip()}
         self.allowed_users = {u.strip() for u in env.get("ALLOWED_USER_IDS", "").split(",") if u.strip()}
+        # With no bot credentials the agent only works with a local client (the Playground).
+        # Once it has a client ID it can be reached from Teams, and then both lists are required.
+        self.registered = bool(env.get("CONNECTIONS__SERVICE_CONNECTION__SETTINGS__CLIENTID"))
         has_key = all(env.get(n) for n in ("AZURE_OPENAI_ENDPOINT", "AZURE_OPENAI_API_KEY"))
         has_deployment = bool(env.get("AZURE_OPENAI_DEPLOYMENT") or env.get("AZURE_OPENAI_DEPLOYMENT_NAME"))
         self.live = has_key and has_deployment

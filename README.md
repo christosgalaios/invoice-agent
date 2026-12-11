@@ -50,7 +50,7 @@ python -m chain.run --replay                           # no key: recorded respon
 python -m chain.run --env ../../.env                   # your key: live
 ```
 
-**In Teams:** open `invoice-agent/` in VS Code with the Agents Toolkit and press F5 ("Debug in Microsoft 365 Agents Playground"), or provision it to your own tenant with the toolkit. `m365agents.yml` and `infra/` are the toolkit's standard bot registration. Before you deploy, set `ALLOWED_TENANT_IDS` and `ALLOWED_USER_IDS`: the agent then answers only the client's tenant and the named finance users. Each conversation sees only its own results.
+**In Teams:** open `invoice-agent/` in VS Code with the Agents Toolkit and press F5 ("Debug in Microsoft 365 Agents Playground"), or provision it to your own tenant with the toolkit. `m365agents.yml` and `infra/` are the toolkit's standard bot registration. Before you deploy, set `ALLOWED_TENANT_IDS` and `ALLOWED_USER_IDS`. The agent then answers only the client's tenant and the named finance users, and a registered bot with either list empty answers nobody. Each conversation sees only its own results.
 
 ## How it works
 
