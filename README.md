@@ -1,5 +1,11 @@
 # Invoice Agent
 
+[![ci](https://github.com/christosgalaios/invoice-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/christosgalaios/invoice-agent/actions/workflows/ci.yml)
+[![secret-scan](https://github.com/christosgalaios/invoice-agent/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/christosgalaios/invoice-agent/actions/workflows/secret-scan.yml)
+![Python 3.11](https://img.shields.io/badge/python-3.11-3776AB)
+![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-gpt--4.1--mini-0078D4)
+![Microsoft 365 Agents Toolkit](https://img.shields.io/badge/Microsoft%20365-Agents%20Toolkit-6264A7)
+
 A Microsoft 365 agent that reads retailer promotion invoices with Azure OpenAI, fills the finance team's spreadsheet, and says which documents a person must check before anything is paid.
 
 Built for a working session with assimil8. The client is a made-up food manufacturer, Brightwell Foods Ltd. Retailers send it PDF invoices for the promotions they ran, and today someone types every line into `template.xlsx` by hand. The stack is fixed by the client: Azure for the AI, and the Microsoft 365 Agents Toolkit for the agent. All names and figures in `files/` are made up.
