@@ -1,0 +1,9 @@
+{
+  "deployment": "gpt-4.1-mini",
+  "api_version": "2024-12-01-preview",
+  "prompt_version": "2026-12-11.1",
+  "schema_version": "1",
+  "recorded": "2026-12-11",
+  "source_run": "run-20261211T105545Z",
+  "note": "Raw Azure OpenAI responses for the 12 sample PDFs. Replay mode feeds them through the real grounding, checks and sheet writer."
+}

@@ -1,0 +1,128 @@
+{
+  "file": "invoice-05.pdf",
+  "header_raw": {
+    "issuer": "KESTREL MARKETS PLC",
+    "invoice_number": "KM-346006",
+    "invoice_date": "2026-11-09",
+    "currency": null,
+    "net_total": "1,997.40",
+    "vat_label": "VAT at 20%",
+    "vat": "399.48",
+    "gross_total": "2,396.88"
+  },
+  "header_parsed": {
+    "supplier": "KESTREL MARKETS PLC",
+    "supplier_note": "Taken as the issuing retailer. Open client question: which party the template's Supplier column means.",
+    "invoice_number": "KM-346006",
+    "invoice_date": "2026-11-09",
+    "currency": null,
+    "net_total": "1997.40",
+    "vat": "399.48",
+    "gross_total": "2396.88"
+  },
+  "computed": {
+    "lines_add_up_to": "1997.40",
+    "vat_at_rate": "399.48",
+    "vat_rate_used": "0.2",
+    "vat_rate_source": "stated on invoice"
+  },
+  "lines": [
+    {
+      "raw": {
+        "promotion": "Half Term Multibuy",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "product": "Berry Crunch Bar 6 pack",
+        "units": "624",
+        "rate": "0.30",
+        "amount": "187.20"
+      },
+      "parsed": {
+        "promotion": "Half Term Multibuy",
+        "product": "Berry Crunch Bar 6 pack",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "units": 624,
+        "rate": "0.30",
+        "amount": "187.20",
+        "implied_rate_per_unit": "0.30"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Half Term Multibuy",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "product": "Apple Crisps 40g",
+        "units": "4,044",
+        "rate": "0.30",
+        "amount": "1,213.20"
+      },
+      "parsed": {
+        "promotion": "Half Term Multibuy",
+        "product": "Apple Crisps 40g",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "units": 4044,
+        "rate": "0.30",
+        "amount": "1213.20",
+        "implied_rate_per_unit": "0.30"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Half Term Multibuy",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "product": "Sea Salt Popcorn 80g",
+        "units": "900",
+        "rate": "0.50",
+        "amount": "450.00"
+      },
+      "parsed": {
+        "promotion": "Half Term Multibuy",
+        "product": "Sea Salt Popcorn 80g",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "units": 900,
+        "rate": "0.50",
+        "amount": "450.00",
+        "implied_rate_per_unit": "0.50"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Half Term Multibuy",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "product": "Oat & Honey Bar 6 pack",
+        "units": "588",
+        "rate": "0.25",
+        "amount": "147.00"
+      },
+      "parsed": {
+        "promotion": "Half Term Multibuy",
+        "product": "Oat & Honey Bar 6 pack",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "units": 588,
+        "rate": "0.25",
+        "amount": "147.00",
+        "implied_rate_per_unit": "0.25"
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "currency_missing",
+      "reason": "no currency printed on the document; not assumed"
+    }
+  ],
+  "needs_person": true,
+  "provenance": {
+    "visual_channel": "Claude (claude-opus-5-5) reading golden/artifacts/png at 200 dpi",
+    "python_channel": "pypdf text layer, golden/artifacts/text",
+    "built_by": "golden/tools/build_golden.py",
+    "status": "Claude-generated golden standard, accepted by the owner on 2026-12-07 without a human key"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "file": "invoice-02.pdf",
+  "header_raw": {
+    "issuer": "Tidewell Co-operative",
+    "invoice_number": "TC-INV-783224",
+    "invoice_date": "13-Nov-26",
+    "currency": "GBP",
+    "net_total": "4,392.60",
+    "vat_label": "VAT GBP",
+    "vat": "878.52",
+    "gross_total": "5,271.12"
+  },
+  "header_parsed": {
+    "supplier": "Tidewell Co-operative",
+    "supplier_note": "Taken as the issuing retailer. Open client question: which party the template's Supplier column means.",
+    "invoice_number": "TC-INV-783224",
+    "invoice_date": "2026-11-13",
+    "currency": "GBP",
+    "net_total": "4392.60",
+    "vat": "878.52",
+    "gross_total": "5271.12"
+  },
+  "computed": {
+    "lines_add_up_to": "4392.60",
+    "vat_at_rate": "878.52",
+    "vat_rate_used": "0.20",
+    "vat_rate_source": "not stated; UK standard 20% assumed for the check only"
+  },
+  "lines": [
+    {
+      "raw": {
+        "promotion": "Lunchbox Savers",
+        "start": "07-Sep-26",
+        "end": "20-Sep-26",
+        "product": "Berry Crunch Bar 6 pack",
+        "units": "2712",
+        "rate": null,
+        "amount": "542.40"
+      },
+      "parsed": {
+        "promotion": "Lunchbox Savers",
+        "product": "Berry Crunch Bar 6 pack",
+        "start": "2026-09-07",
+        "end": "2026-09-20",
+        "units": 2712,
+        "rate": null,
+        "amount": "542.40",
+        "implied_rate_per_unit": "0.20"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Lunchbox Savers",
+        "start": "07-Sep-26",
+        "end": "20-Sep-26",
+        "product": "Apple Crisps 40g",
+        "units": "4116",
+        "rate": null,
+        "amount": "1,029.00"
+      },
+      "parsed": {
+        "promotion": "Lunchbox Savers",
+        "product": "Apple Crisps 40g",
+        "start": "2026-09-07",
+        "end": "2026-09-20",
+        "units": 4116,
+        "rate": null,
+        "amount": "1029.00",
+        "implied_rate_per_unit": "0.25"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Lunchbox Savers",
+        "start": "07-Sep-26",
+        "end": "20-Sep-26",
+        "product": "Sea Salt Popcorn 80g",
+        "units": "720",
+        "rate": null,
+        "amount": "288.00"
+      },
+      "parsed": {
+        "promotion": "Lunchbox Savers",
+        "product": "Sea Salt Popcorn 80g",
+        "start": "2026-09-07",
+        "end": "2026-09-20",
+        "units": 720,
+        "rate": null,
+        "amount": "288.00",
+        "implied_rate_per_unit": "0.40"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Bonfire Night Feature",
+        "start": "26-Oct-26",
+        "end": "04-Nov-26",
+        "product": "Apple Crisps 40g",
+        "units": "2208",
+        "rate": null,
+        "amount": "883.20"
+      },
+      "parsed": {
+        "promotion": "Bonfire Night Feature",
+        "product": "Apple Crisps 40g",
+        "start": "2026-10-26",
+        "end": "2026-11-04",
+        "units": 2208,
+        "rate": null,
+        "amount": "883.20",
+        "implied_rate_per_unit": "0.40"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Bonfire Night Feature",
+        "start": "26-Oct-26",
+        "end": "04-Nov-26",
+        "product": "Granola Pot 300g",
+        "units": "2088",
+        "rate": null,
+        "amount": "1,044.00"
+      },
+      "parsed": {
+        "promotion": "Bonfire Night Feature",
+        "product": "Granola Pot 300g",
+        "start": "2026-10-26",
+        "end": "2026-11-04",
+        "units": 2088,
+        "rate": null,
+        "amount": "1044.00",
+        "implied_rate_per_unit": "0.50"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Bonfire Night Feature",
+        "start": "26-Oct-26",
+        "end": "04-Nov-26",
+        "product": "Fruit & Nut Mix 150g",
+        "units": "2424",
+        "rate": null,
+        "amount": "606.00"
+      },
+      "parsed": {
+        "promotion": "Bonfire Night Feature",
+        "product": "Fruit & Nut Mix 150g",
+        "start": "2026-10-26",
+        "end": "2026-11-04",
+        "units": 2424,
+        "rate": null,
+        "amount": "606.00",
+        "implied_rate_per_unit": "0.25"
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "possible_double_claim",
+      "reason": "line 4: Tidewell Co-operative / Bonfire Night Feature / Apple Crisps 40g / 2026-10-26 to 2026-11-04 claimed on lines [('invoice-02.pdf', 4), ('invoice-11.pdf', 2)]"
+    },
+    {
+      "code": "rate_differs_across_invoices",
+      "reason": "line 4: implied 0.40 per unit; same promotion and product at other rates elsewhere. Needs the agreed rate card."
+    }
+  ],
+  "needs_person": true,
+  "provenance": {
+    "visual_channel": "Claude (claude-opus-5-5) reading golden/artifacts/png at 200 dpi",
+    "python_channel": "pypdf text layer, golden/artifacts/text",
+    "built_by": "golden/tools/build_golden.py",
+    "status": "Claude-generated golden standard, accepted by the owner on 2026-12-07 without a human key"
+  }
+}

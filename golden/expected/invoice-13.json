@@ -1,0 +1,165 @@
+{
+  "file": "invoice-13.pdf",
+  "header_raw": {
+    "issuer": "Tidewell Co-operative",
+    "invoice_number": "TC-INV-305904",
+    "invoice_date": "07-Oct-26",
+    "currency": "GBP",
+    "net_total": "7,518.00",
+    "vat_label": "VAT GBP",
+    "vat": "1,503.60",
+    "gross_total": "9,021.60"
+  },
+  "header_parsed": {
+    "supplier": "Tidewell Co-operative",
+    "supplier_note": "Taken as the issuing retailer. Open client question: which party the template's Supplier column means.",
+    "invoice_number": "TC-INV-305904",
+    "invoice_date": "2026-10-07",
+    "currency": "GBP",
+    "net_total": "7518.00",
+    "vat": "1503.60",
+    "gross_total": "9021.60"
+  },
+  "computed": {
+    "lines_add_up_to": "7518.00",
+    "vat_at_rate": "1503.60",
+    "vat_rate_used": "0.20",
+    "vat_rate_source": "not stated; UK standard 20% assumed for the check only"
+  },
+  "lines": [
+    {
+      "raw": {
+        "promotion": "Autumn Price Drop",
+        "start": "14-Sep-26",
+        "end": "04-Oct-26",
+        "product": "Oat & Honey Bar 6 pack",
+        "units": "3480",
+        "rate": null,
+        "amount": "522.00"
+      },
+      "parsed": {
+        "promotion": "Autumn Price Drop",
+        "product": "Oat & Honey Bar 6 pack",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "units": 3480,
+        "rate": null,
+        "amount": "522.00",
+        "implied_rate_per_unit": "0.15"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Autumn Price Drop",
+        "start": "14-Sep-26",
+        "end": "04-Oct-26",
+        "product": "Apple Crisps 40g",
+        "units": "3924",
+        "rate": null,
+        "amount": "1,569.60"
+      },
+      "parsed": {
+        "promotion": "Autumn Price Drop",
+        "product": "Apple Crisps 40g",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "units": 3924,
+        "rate": null,
+        "amount": "1569.60",
+        "implied_rate_per_unit": "0.40"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Autumn Price Drop",
+        "start": "14-Sep-26",
+        "end": "04-Oct-26",
+        "product": "Sea Salt Popcorn 80g",
+        "units": "4572",
+        "rate": null,
+        "amount": "1,828.80"
+      },
+      "parsed": {
+        "promotion": "Autumn Price Drop",
+        "product": "Sea Salt Popcorn 80g",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "units": 4572,
+        "rate": null,
+        "amount": "1828.80",
+        "implied_rate_per_unit": "0.40"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Autumn Price Drop",
+        "start": "14-Sep-26",
+        "end": "04-Oct-26",
+        "product": "Dark Chocolate Rice Cakes",
+        "units": "1464",
+        "rate": null,
+        "amount": "585.60"
+      },
+      "parsed": {
+        "promotion": "Autumn Price Drop",
+        "product": "Dark Chocolate Rice Cakes",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "units": 1464,
+        "rate": null,
+        "amount": "585.60",
+        "implied_rate_per_unit": "0.40"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Back to School 3 for 2",
+        "start": "31-Aug-26",
+        "end": "13-Sep-26",
+        "product": "Apple Crisps 40g",
+        "units": "2592",
+        "rate": null,
+        "amount": "1,296.00"
+      },
+      "parsed": {
+        "promotion": "Back to School 3 for 2",
+        "product": "Apple Crisps 40g",
+        "start": "2026-08-31",
+        "end": "2026-09-13",
+        "units": 2592,
+        "rate": null,
+        "amount": "1296.00",
+        "implied_rate_per_unit": "0.50"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Back to School 3 for 2",
+        "start": "31-Aug-26",
+        "end": "13-Sep-26",
+        "product": "Peanut Butter Bites 120g",
+        "units": "3432",
+        "rate": null,
+        "amount": "1,716.00"
+      },
+      "parsed": {
+        "promotion": "Back to School 3 for 2",
+        "product": "Peanut Butter Bites 120g",
+        "start": "2026-08-31",
+        "end": "2026-09-13",
+        "units": 3432,
+        "rate": null,
+        "amount": "1716.00",
+        "implied_rate_per_unit": "0.50"
+      }
+    }
+  ],
+  "flags": [],
+  "needs_person": false,
+  "provenance": {
+    "visual_channel": "Claude (claude-opus-5-5) reading golden/artifacts/png at 200 dpi",
+    "python_channel": "pypdf text layer, golden/artifacts/text",
+    "built_by": "golden/tools/build_golden.py",
+    "status": "Claude-generated golden standard, accepted by the owner on 2026-12-07 without a human key"
+  }
+}

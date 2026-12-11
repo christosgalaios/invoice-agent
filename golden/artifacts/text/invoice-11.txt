@@ -1,0 +1,14 @@
+Tidewell Co-operative
+Trading terms and promotions team
+Invoice reference: TC-INV-217006
+Tax point: 07-Nov-26
+Supplier: Brightwell Foods Ltd
+No Promotion name From To Item Volume Net GBP
+1 Bonfire Night Feature 26-Oct-26 04-Nov-26 Berry Crunch Bar 6 pack 2652 663.00
+2 Bonfire Night Feature 26-Oct-26 04-Nov-26 Apple Crisps 40g 3036 607.20
+3 Bonfire Night Feature 26-Oct-26 04-Nov-26 Dark Chocolate Rice Cakes 552 110.40
+4 Bonfire Night Feature 26-Oct-26 04-Nov-26 Peanut Butter Bites 120g 540 162.00
+TOTAL NET GBP 1,542.60
+VAT GBP 308.52
+TOTAL PAYABLE GBP 1,851.12
+Made-up document for demonstration. Not a real invoice.

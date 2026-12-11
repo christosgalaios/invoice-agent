@@ -1,0 +1,107 @@
+{
+  "file": "invoice-06.pdf",
+  "header_raw": {
+    "issuer": "Dovecote Stores Ltd",
+    "invoice_number": "DS/2026/303470",
+    "invoice_date": "17/09/2026",
+    "currency": null,
+    "net_total": "2,746.80",
+    "vat_label": "VAT",
+    "vat": "549.36",
+    "gross_total": "3,296.16"
+  },
+  "header_parsed": {
+    "supplier": "Dovecote Stores Ltd",
+    "supplier_note": "Taken as the issuing retailer. Open client question: which party the template's Supplier column means.",
+    "invoice_number": "DS/2026/303470",
+    "invoice_date": "2026-09-17",
+    "currency": null,
+    "net_total": "2746.80",
+    "vat": "549.36",
+    "gross_total": "3296.16"
+  },
+  "computed": {
+    "lines_add_up_to": "2746.80",
+    "vat_at_rate": "549.36",
+    "vat_rate_used": "0.20",
+    "vat_rate_source": "not stated; UK standard 20% assumed for the check only"
+  },
+  "lines": [
+    {
+      "raw": {
+        "promotion": "Back to School 3 for 2",
+        "start": "31/08/2026",
+        "end": "13/09/2026",
+        "product": "Dark Chocolate Rice Cakes",
+        "units": "3960",
+        "rate": null,
+        "amount": "594.00"
+      },
+      "parsed": {
+        "promotion": "Back to School 3 for 2",
+        "product": "Dark Chocolate Rice Cakes",
+        "start": "2026-08-31",
+        "end": "2026-09-13",
+        "units": 3960,
+        "rate": null,
+        "amount": "594.00",
+        "implied_rate_per_unit": "0.15"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Back to School 3 for 2",
+        "start": "31/08/2026",
+        "end": "13/09/2026",
+        "product": "Peanut Butter Bites 120g",
+        "units": "3552",
+        "rate": null,
+        "amount": "532.80"
+      },
+      "parsed": {
+        "promotion": "Back to School 3 for 2",
+        "product": "Peanut Butter Bites 120g",
+        "start": "2026-08-31",
+        "end": "2026-09-13",
+        "units": 3552,
+        "rate": null,
+        "amount": "532.80",
+        "implied_rate_per_unit": "0.15"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Back to School 3 for 2",
+        "start": "31/08/2026",
+        "end": "13/09/2026",
+        "product": "Berry Crunch Bar 6 pack",
+        "units": "3240",
+        "rate": null,
+        "amount": "1,620.00"
+      },
+      "parsed": {
+        "promotion": "Back to School 3 for 2",
+        "product": "Berry Crunch Bar 6 pack",
+        "start": "2026-08-31",
+        "end": "2026-09-13",
+        "units": 3240,
+        "rate": null,
+        "amount": "1620.00",
+        "implied_rate_per_unit": "0.50"
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "currency_missing",
+      "reason": "no currency printed on the document; not assumed"
+    }
+  ],
+  "needs_person": true,
+  "provenance": {
+    "visual_channel": "Claude (claude-opus-5-5) reading golden/artifacts/png at 200 dpi",
+    "python_channel": "pypdf text layer, golden/artifacts/text",
+    "built_by": "golden/tools/build_golden.py",
+    "status": "Claude-generated golden standard, accepted by the owner on 2026-12-07 without a human key"
+  }
+}

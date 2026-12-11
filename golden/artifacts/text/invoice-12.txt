@@ -1,0 +1,14 @@
+KESTREL MARKETS PLC
+PROMOTIONAL FUNDING INVOICE
+Bill to: Brightwell Foods Ltd
+Invoice No: KM-301768
+Invoice Date: 2026-10-27
+Promotion: Meal Deal Add-on
+Promotion period: 2026-09-21 to 2026-10-18
+Line Description Units Rate Amount
+001 Fruit & Nut Mix 150g 3,024 0.30 907.20
+002 Dark Chocolate Rice Cakes 3,276 0.40 1,310.40
+Net total 2,217.60
+VAT at 20% 443.52
+Total due 2,661.12
+Made-up document for demonstration. Not a real invoice.

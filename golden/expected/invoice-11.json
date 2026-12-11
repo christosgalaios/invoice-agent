@@ -1,0 +1,132 @@
+{
+  "file": "invoice-11.pdf",
+  "header_raw": {
+    "issuer": "Tidewell Co-operative",
+    "invoice_number": "TC-INV-217006",
+    "invoice_date": "07-Nov-26",
+    "currency": "GBP",
+    "net_total": "1,542.60",
+    "vat_label": "VAT GBP",
+    "vat": "308.52",
+    "gross_total": "1,851.12"
+  },
+  "header_parsed": {
+    "supplier": "Tidewell Co-operative",
+    "supplier_note": "Taken as the issuing retailer. Open client question: which party the template's Supplier column means.",
+    "invoice_number": "TC-INV-217006",
+    "invoice_date": "2026-11-07",
+    "currency": "GBP",
+    "net_total": "1542.60",
+    "vat": "308.52",
+    "gross_total": "1851.12"
+  },
+  "computed": {
+    "lines_add_up_to": "1542.60",
+    "vat_at_rate": "308.52",
+    "vat_rate_used": "0.20",
+    "vat_rate_source": "not stated; UK standard 20% assumed for the check only"
+  },
+  "lines": [
+    {
+      "raw": {
+        "promotion": "Bonfire Night Feature",
+        "start": "26-Oct-26",
+        "end": "04-Nov-26",
+        "product": "Berry Crunch Bar 6 pack",
+        "units": "2652",
+        "rate": null,
+        "amount": "663.00"
+      },
+      "parsed": {
+        "promotion": "Bonfire Night Feature",
+        "product": "Berry Crunch Bar 6 pack",
+        "start": "2026-10-26",
+        "end": "2026-11-04",
+        "units": 2652,
+        "rate": null,
+        "amount": "663.00",
+        "implied_rate_per_unit": "0.25"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Bonfire Night Feature",
+        "start": "26-Oct-26",
+        "end": "04-Nov-26",
+        "product": "Apple Crisps 40g",
+        "units": "3036",
+        "rate": null,
+        "amount": "607.20"
+      },
+      "parsed": {
+        "promotion": "Bonfire Night Feature",
+        "product": "Apple Crisps 40g",
+        "start": "2026-10-26",
+        "end": "2026-11-04",
+        "units": 3036,
+        "rate": null,
+        "amount": "607.20",
+        "implied_rate_per_unit": "0.20"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Bonfire Night Feature",
+        "start": "26-Oct-26",
+        "end": "04-Nov-26",
+        "product": "Dark Chocolate Rice Cakes",
+        "units": "552",
+        "rate": null,
+        "amount": "110.40"
+      },
+      "parsed": {
+        "promotion": "Bonfire Night Feature",
+        "product": "Dark Chocolate Rice Cakes",
+        "start": "2026-10-26",
+        "end": "2026-11-04",
+        "units": 552,
+        "rate": null,
+        "amount": "110.40",
+        "implied_rate_per_unit": "0.20"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Bonfire Night Feature",
+        "start": "26-Oct-26",
+        "end": "04-Nov-26",
+        "product": "Peanut Butter Bites 120g",
+        "units": "540",
+        "rate": null,
+        "amount": "162.00"
+      },
+      "parsed": {
+        "promotion": "Bonfire Night Feature",
+        "product": "Peanut Butter Bites 120g",
+        "start": "2026-10-26",
+        "end": "2026-11-04",
+        "units": 540,
+        "rate": null,
+        "amount": "162.00",
+        "implied_rate_per_unit": "0.30"
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "possible_double_claim",
+      "reason": "line 2: Tidewell Co-operative / Bonfire Night Feature / Apple Crisps 40g / 2026-10-26 to 2026-11-04 claimed on lines [('invoice-02.pdf', 4), ('invoice-11.pdf', 2)]"
+    },
+    {
+      "code": "rate_differs_across_invoices",
+      "reason": "line 2: implied 0.20 per unit; same promotion and product at other rates elsewhere. Needs the agreed rate card."
+    }
+  ],
+  "needs_person": true,
+  "provenance": {
+    "visual_channel": "Claude (claude-opus-5-5) reading golden/artifacts/png at 200 dpi",
+    "python_channel": "pypdf text layer, golden/artifacts/text",
+    "built_by": "golden/tools/build_golden.py",
+    "status": "Claude-generated golden standard, accepted by the owner on 2026-12-07 without a human key"
+  }
+}

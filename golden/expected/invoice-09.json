@@ -1,0 +1,149 @@
+{
+  "file": "invoice-09.pdf",
+  "header_raw": {
+    "issuer": "MARLOW & PIKE WHOLESALE",
+    "invoice_number": "MPW854489",
+    "invoice_date": "07 November 2026",
+    "currency": "GBP",
+    "net_total": "4,375.20",
+    "vat_label": "VAT 20%",
+    "vat": "875.04",
+    "gross_total": "5,250.24"
+  },
+  "header_parsed": {
+    "supplier": "MARLOW & PIKE WHOLESALE",
+    "supplier_note": "Taken as the issuing retailer. Open client question: which party the template's Supplier column means.",
+    "invoice_number": "MPW854489",
+    "invoice_date": "2026-11-07",
+    "currency": "GBP",
+    "net_total": "4375.20",
+    "vat": "875.04",
+    "gross_total": "5250.24"
+  },
+  "computed": {
+    "lines_add_up_to": "4375.20",
+    "vat_at_rate": "875.04",
+    "vat_rate_used": "0.2",
+    "vat_rate_source": "stated on invoice"
+  },
+  "lines": [
+    {
+      "raw": {
+        "promotion": "Lunchbox Savers",
+        "start": "07 September 2026",
+        "end": "20 September 2026",
+        "product": "Berry Crunch Bar 6 pack",
+        "units": "3948",
+        "rate": null,
+        "amount": "789.60"
+      },
+      "parsed": {
+        "promotion": "Lunchbox Savers",
+        "product": "Berry Crunch Bar 6 pack",
+        "start": "2026-09-07",
+        "end": "2026-09-20",
+        "units": 3948,
+        "rate": null,
+        "amount": "789.60",
+        "implied_rate_per_unit": "0.20"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Lunchbox Savers",
+        "start": "07 September 2026",
+        "end": "20 September 2026",
+        "product": "Oat & Honey Bar 6 pack",
+        "units": "3288",
+        "rate": null,
+        "amount": "986.40"
+      },
+      "parsed": {
+        "promotion": "Lunchbox Savers",
+        "product": "Oat & Honey Bar 6 pack",
+        "start": "2026-09-07",
+        "end": "2026-09-20",
+        "units": 3288,
+        "rate": null,
+        "amount": "986.40",
+        "implied_rate_per_unit": "0.30"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Lunchbox Savers",
+        "start": "07 September 2026",
+        "end": "20 September 2026",
+        "product": "Fruit & Nut Mix 150g",
+        "units": "1188",
+        "rate": null,
+        "amount": "356.40"
+      },
+      "parsed": {
+        "promotion": "Lunchbox Savers",
+        "product": "Fruit & Nut Mix 150g",
+        "start": "2026-09-07",
+        "end": "2026-09-20",
+        "units": 1188,
+        "rate": null,
+        "amount": "356.40",
+        "implied_rate_per_unit": "0.30"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Half Term Multibuy",
+        "start": "19 October 2026",
+        "end": "01 November 2026",
+        "product": "Berry Crunch Bar 6 pack",
+        "units": "4668",
+        "rate": null,
+        "amount": "1,400.40"
+      },
+      "parsed": {
+        "promotion": "Half Term Multibuy",
+        "product": "Berry Crunch Bar 6 pack",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "units": 4668,
+        "rate": null,
+        "amount": "1400.40",
+        "implied_rate_per_unit": "0.30"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Half Term Multibuy",
+        "start": "19 October 2026",
+        "end": "01 November 2026",
+        "product": "Peanut Butter Bites 120g",
+        "units": "4212",
+        "rate": null,
+        "amount": "842.40"
+      },
+      "parsed": {
+        "promotion": "Half Term Multibuy",
+        "product": "Peanut Butter Bites 120g",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "units": 4212,
+        "rate": null,
+        "amount": "842.40",
+        "implied_rate_per_unit": "0.20"
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "possible_double_claim",
+      "reason": "line 4: MARLOW & PIKE WHOLESALE / Half Term Multibuy / Berry Crunch Bar 6 pack / 2026-10-19 to 2026-11-01 claimed on lines [('invoice-07.pdf', 1), ('invoice-09.pdf', 4)]"
+    }
+  ],
+  "needs_person": true,
+  "provenance": {
+    "visual_channel": "Claude (claude-opus-5-5) reading golden/artifacts/png at 200 dpi",
+    "python_channel": "pypdf text layer, golden/artifacts/text",
+    "built_by": "golden/tools/build_golden.py",
+    "status": "Claude-generated golden standard, accepted by the owner on 2026-12-07 without a human key"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "file": "invoice-10.pdf",
+  "header_raw": {
+    "issuer": "Orchard Lane Grocers",
+    "invoice_number": "OLG/613941",
+    "invoice_date": "13 November 2026",
+    "currency": "£",
+    "net_total": "3,380.40",
+    "vat_label": "VAT",
+    "vat": "676.08",
+    "gross_total": "4,056.48"
+  },
+  "header_parsed": {
+    "supplier": "Orchard Lane Grocers",
+    "supplier_note": "Taken as the issuing retailer. Open client question: which party the template's Supplier column means.",
+    "invoice_number": "OLG/613941",
+    "invoice_date": "2026-11-13",
+    "currency": "£",
+    "net_total": "3380.40",
+    "vat": "676.08",
+    "gross_total": "4056.48"
+  },
+  "computed": {
+    "lines_add_up_to": "3380.40",
+    "vat_at_rate": "676.08",
+    "vat_rate_used": "0.20",
+    "vat_rate_source": "not stated; UK standard 20% assumed for the check only"
+  },
+  "lines": [
+    {
+      "raw": {
+        "promotion": "Bonfire Night Feature",
+        "start": "26/10/26",
+        "end": "4/11/26",
+        "product": "Apple Crisps 40g",
+        "units": "3,948",
+        "rate": null,
+        "amount": "1,579.20"
+      },
+      "parsed": {
+        "promotion": "Bonfire Night Feature",
+        "product": "Apple Crisps 40g",
+        "start": "2026-10-26",
+        "end": "2026-11-04",
+        "units": 3948,
+        "rate": null,
+        "amount": "1579.20",
+        "implied_rate_per_unit": "0.40"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Bonfire Night Feature",
+        "start": "26/10/26",
+        "end": "4/11/26",
+        "product": "Granola Pot 300g",
+        "units": "2,460",
+        "rate": null,
+        "amount": "1,230.00"
+      },
+      "parsed": {
+        "promotion": "Bonfire Night Feature",
+        "product": "Granola Pot 300g",
+        "start": "2026-10-26",
+        "end": "2026-11-04",
+        "units": 2460,
+        "rate": null,
+        "amount": "1230.00",
+        "implied_rate_per_unit": "0.50"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Bonfire Night Feature",
+        "start": "26/10/26",
+        "end": "4/11/26",
+        "product": "Fruit & Nut Mix 150g",
+        "units": "2,856",
+        "rate": null,
+        "amount": "571.20"
+      },
+      "parsed": {
+        "promotion": "Bonfire Night Feature",
+        "product": "Fruit & Nut Mix 150g",
+        "start": "2026-10-26",
+        "end": "2026-11-04",
+        "units": 2856,
+        "rate": null,
+        "amount": "571.20",
+        "implied_rate_per_unit": "0.20"
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "not_an_invoice",
+      "reason": "client ruling 2026-12-11: claims cannot be processed; it has to be an invoice, so a claim goes to a person"
+    }
+  ],
+  "needs_person": true,
+  "provenance": {
+    "visual_channel": "Claude (claude-opus-5-5) reading golden/artifacts/png at 200 dpi",
+    "python_channel": "pypdf text layer, golden/artifacts/text",
+    "built_by": "golden/tools/build_golden.py",
+    "status": "Claude-generated golden standard, accepted by the owner on 2026-12-07 without a human key"
+  }
+}

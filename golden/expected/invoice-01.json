@@ -1,0 +1,123 @@
+{
+  "file": "invoice-01.pdf",
+  "header_raw": {
+    "issuer": "MARLOW & PIKE WHOLESALE",
+    "invoice_number": "MPW947134",
+    "invoice_date": "20 September 2026",
+    "currency": "GBP",
+    "net_total": "2,575.20",
+    "vat_label": "VAT 20%",
+    "vat": "515.04",
+    "gross_total": "3,090.24"
+  },
+  "header_parsed": {
+    "supplier": "MARLOW & PIKE WHOLESALE",
+    "supplier_note": "Taken as the issuing retailer. Open client question: which party the template's Supplier column means.",
+    "invoice_number": "MPW947134",
+    "invoice_date": "2026-09-20",
+    "currency": "GBP",
+    "net_total": "2575.20",
+    "vat": "515.04",
+    "gross_total": "3090.24"
+  },
+  "computed": {
+    "lines_add_up_to": "2575.20",
+    "vat_at_rate": "515.04",
+    "vat_rate_used": "0.2",
+    "vat_rate_source": "stated on invoice"
+  },
+  "lines": [
+    {
+      "raw": {
+        "promotion": "Back to School 3 for 2",
+        "start": "31 August 2026",
+        "end": "13 September 2026",
+        "product": "Berry Crunch Bar 6 pack",
+        "units": "444",
+        "rate": null,
+        "amount": "66.60"
+      },
+      "parsed": {
+        "promotion": "Back to School 3 for 2",
+        "product": "Berry Crunch Bar 6 pack",
+        "start": "2026-08-31",
+        "end": "2026-09-13",
+        "units": 444,
+        "rate": null,
+        "amount": "66.60",
+        "implied_rate_per_unit": "0.15"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Back to School 3 for 2",
+        "start": "31 August 2026",
+        "end": "13 September 2026",
+        "product": "Sea Salt Popcorn 80g",
+        "units": "4308",
+        "rate": null,
+        "amount": "646.20"
+      },
+      "parsed": {
+        "promotion": "Back to School 3 for 2",
+        "product": "Sea Salt Popcorn 80g",
+        "start": "2026-08-31",
+        "end": "2026-09-13",
+        "units": 4308,
+        "rate": null,
+        "amount": "646.20",
+        "implied_rate_per_unit": "0.15"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Back to School 3 for 2",
+        "start": "31 August 2026",
+        "end": "13 September 2026",
+        "product": "Apple Crisps 40g",
+        "units": "3432",
+        "rate": null,
+        "amount": "1,372.80"
+      },
+      "parsed": {
+        "promotion": "Back to School 3 for 2",
+        "product": "Apple Crisps 40g",
+        "start": "2026-08-31",
+        "end": "2026-09-13",
+        "units": 3432,
+        "rate": null,
+        "amount": "1372.80",
+        "implied_rate_per_unit": "0.40"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Back to School 3 for 2",
+        "start": "31 August 2026",
+        "end": "13 September 2026",
+        "product": "Oat & Honey Bar 6 pack",
+        "units": "2448",
+        "rate": null,
+        "amount": "489.60"
+      },
+      "parsed": {
+        "promotion": "Back to School 3 for 2",
+        "product": "Oat & Honey Bar 6 pack",
+        "start": "2026-08-31",
+        "end": "2026-09-13",
+        "units": 2448,
+        "rate": null,
+        "amount": "489.60",
+        "implied_rate_per_unit": "0.20"
+      }
+    }
+  ],
+  "flags": [],
+  "needs_person": false,
+  "provenance": {
+    "visual_channel": "Claude (claude-opus-5-5) reading golden/artifacts/png at 200 dpi",
+    "python_channel": "pypdf text layer, golden/artifacts/text",
+    "built_by": "golden/tools/build_golden.py",
+    "status": "Claude-generated golden standard, accepted by the owner on 2026-12-07 without a human key"
+  }
+}

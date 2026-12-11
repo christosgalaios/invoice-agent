@@ -1,0 +1,210 @@
+{
+  "_about": "Visual channel. Strings transcribed by Claude (claude-opus-5-5) from the 200 dpi PNG renders in golden/artifacts/png, exactly as printed. No value computed or corrected. currency is the token printed next to amounts on that document, or null when the document prints none. Transcribed 2026-12-07.",
+  "invoices": [
+    {
+      "file": "invoice-01.pdf",
+      "issuer": "MARLOW & PIKE WHOLESALE",
+      "invoice_number": "MPW947134",
+      "invoice_date": "20 September 2026",
+      "currency": "GBP",
+      "net_total": "2,575.20",
+      "vat_label": "VAT 20%",
+      "vat": "515.04",
+      "gross_total": "3,090.24",
+      "lines": [
+        {"promotion": "Back to School 3 for 2", "start": "31 August 2026", "end": "13 September 2026", "product": "Berry Crunch Bar 6 pack", "units": "444", "rate": null, "amount": "66.60"},
+        {"promotion": "Back to School 3 for 2", "start": "31 August 2026", "end": "13 September 2026", "product": "Sea Salt Popcorn 80g", "units": "4308", "rate": null, "amount": "646.20"},
+        {"promotion": "Back to School 3 for 2", "start": "31 August 2026", "end": "13 September 2026", "product": "Apple Crisps 40g", "units": "3432", "rate": null, "amount": "1,372.80"},
+        {"promotion": "Back to School 3 for 2", "start": "31 August 2026", "end": "13 September 2026", "product": "Oat & Honey Bar 6 pack", "units": "2448", "rate": null, "amount": "489.60"}
+      ]
+    },
+    {
+      "file": "invoice-02.pdf",
+      "issuer": "Tidewell Co-operative",
+      "invoice_number": "TC-INV-783224",
+      "invoice_date": "13-Nov-26",
+      "currency": "GBP",
+      "net_total": "4,392.60",
+      "vat_label": "VAT GBP",
+      "vat": "878.52",
+      "gross_total": "5,271.12",
+      "lines": [
+        {"promotion": "Lunchbox Savers", "start": "07-Sep-26", "end": "20-Sep-26", "product": "Berry Crunch Bar 6 pack", "units": "2712", "rate": null, "amount": "542.40"},
+        {"promotion": "Lunchbox Savers", "start": "07-Sep-26", "end": "20-Sep-26", "product": "Apple Crisps 40g", "units": "4116", "rate": null, "amount": "1,029.00"},
+        {"promotion": "Lunchbox Savers", "start": "07-Sep-26", "end": "20-Sep-26", "product": "Sea Salt Popcorn 80g", "units": "720", "rate": null, "amount": "288.00"},
+        {"promotion": "Bonfire Night Feature", "start": "26-Oct-26", "end": "04-Nov-26", "product": "Apple Crisps 40g", "units": "2208", "rate": null, "amount": "883.20"},
+        {"promotion": "Bonfire Night Feature", "start": "26-Oct-26", "end": "04-Nov-26", "product": "Granola Pot 300g", "units": "2088", "rate": null, "amount": "1,044.00"},
+        {"promotion": "Bonfire Night Feature", "start": "26-Oct-26", "end": "04-Nov-26", "product": "Fruit & Nut Mix 150g", "units": "2424", "rate": null, "amount": "606.00"}
+      ]
+    },
+    {
+      "file": "invoice-03.pdf",
+      "issuer": "Orchard Lane Grocers",
+      "invoice_number": "OLG/404806",
+      "invoice_date": "19 September 2026",
+      "currency": "£",
+      "net_total": "1,452.00",
+      "vat_label": "VAT",
+      "vat": "290.40",
+      "gross_total": "1,742.40",
+      "lines": [
+        {"promotion": "Back to School 3 for 2", "start": "31/8/26", "end": "13/9/26", "product": "Fruit & Nut Mix 150g", "units": "2,556", "rate": null, "amount": "1,022.40"},
+        {"promotion": "Back to School 3 for 2", "start": "31/8/26", "end": "13/9/26", "product": "Sea Salt Popcorn 80g", "units": "2,148", "rate": null, "amount": "429.60"}
+      ]
+    },
+    {
+      "file": "invoice-04.pdf",
+      "issuer": "KESTREL MARKETS PLC",
+      "invoice_number": "KM-319769",
+      "invoice_date": "2026-10-10",
+      "currency": null,
+      "net_total": "1,536.00",
+      "vat_label": "VAT at 20%",
+      "vat": "307.20",
+      "gross_total": "1,843.20",
+      "lines": [
+        {"promotion": "Autumn Price Drop", "start": "2026-09-14", "end": "2026-10-04", "product": "Granola Pot 300g", "units": "4,560", "rate": "0.15", "amount": "684.00"},
+        {"promotion": "Autumn Price Drop", "start": "2026-09-14", "end": "2026-10-04", "product": "Berry Crunch Bar 6 pack", "units": "756", "rate": "0.20", "amount": "151.20"},
+        {"promotion": "Autumn Price Drop", "start": "2026-09-14", "end": "2026-10-04", "product": "Fruit & Nut Mix 150g", "units": "1,752", "rate": "0.40", "amount": "700.80"}
+      ]
+    },
+    {
+      "file": "invoice-05.pdf",
+      "issuer": "KESTREL MARKETS PLC",
+      "invoice_number": "KM-346006",
+      "invoice_date": "2026-11-09",
+      "currency": null,
+      "net_total": "1,997.40",
+      "vat_label": "VAT at 20%",
+      "vat": "399.48",
+      "gross_total": "2,396.88",
+      "lines": [
+        {"promotion": "Half Term Multibuy", "start": "2026-10-19", "end": "2026-11-01", "product": "Berry Crunch Bar 6 pack", "units": "624", "rate": "0.30", "amount": "187.20"},
+        {"promotion": "Half Term Multibuy", "start": "2026-10-19", "end": "2026-11-01", "product": "Apple Crisps 40g", "units": "4,044", "rate": "0.30", "amount": "1,213.20"},
+        {"promotion": "Half Term Multibuy", "start": "2026-10-19", "end": "2026-11-01", "product": "Sea Salt Popcorn 80g", "units": "900", "rate": "0.50", "amount": "450.00"},
+        {"promotion": "Half Term Multibuy", "start": "2026-10-19", "end": "2026-11-01", "product": "Oat & Honey Bar 6 pack", "units": "588", "rate": "0.25", "amount": "147.00"}
+      ]
+    },
+    {
+      "file": "invoice-06.pdf",
+      "issuer": "Dovecote Stores Ltd",
+      "invoice_number": "DS/2026/303470",
+      "invoice_date": "17/09/2026",
+      "currency": null,
+      "net_total": "2,746.80",
+      "vat_label": "VAT",
+      "vat": "549.36",
+      "gross_total": "3,296.16",
+      "lines": [
+        {"promotion": "Back to School 3 for 2", "start": "31/08/2026", "end": "13/09/2026", "product": "Dark Chocolate Rice Cakes", "units": "3960", "rate": null, "amount": "594.00"},
+        {"promotion": "Back to School 3 for 2", "start": "31/08/2026", "end": "13/09/2026", "product": "Peanut Butter Bites 120g", "units": "3552", "rate": null, "amount": "532.80"},
+        {"promotion": "Back to School 3 for 2", "start": "31/08/2026", "end": "13/09/2026", "product": "Berry Crunch Bar 6 pack", "units": "3240", "rate": null, "amount": "1,620.00"}
+      ]
+    },
+    {
+      "file": "invoice-07.pdf",
+      "issuer": "MARLOW & PIKE WHOLESALE",
+      "invoice_number": "MPW280526",
+      "invoice_date": "05 November 2026",
+      "currency": "GBP",
+      "net_total": "4,494.60",
+      "vat_label": "VAT 20%",
+      "vat": "898.92",
+      "gross_total": "5,393.52",
+      "lines": [
+        {"promotion": "Half Term Multibuy", "start": "19 October 2026", "end": "01 November 2026", "product": "Berry Crunch Bar 6 pack", "units": "2328", "rate": null, "amount": "698.40"},
+        {"promotion": "Half Term Multibuy", "start": "19 October 2026", "end": "01 November 2026", "product": "Fruit & Nut Mix 150g", "units": "4284", "rate": null, "amount": "1,713.60"},
+        {"promotion": "Half Term Multibuy", "start": "19 October 2026", "end": "01 November 2026", "product": "Oat & Honey Bar 6 pack", "units": "972", "rate": null, "amount": "486.00"},
+        {"promotion": "Half Term Multibuy", "start": "19 October 2026", "end": "01 November 2026", "product": "Granola Pot 300g", "units": "2076", "rate": null, "amount": "519.00"},
+        {"promotion": "Autumn Price Drop", "start": "14 September 2026", "end": "04 October 2026", "product": "Apple Crisps 40g", "units": "3300", "rate": null, "amount": "660.00"},
+        {"promotion": "Autumn Price Drop", "start": "14 September 2026", "end": "04 October 2026", "product": "Oat & Honey Bar 6 pack", "units": "612", "rate": null, "amount": "244.80"},
+        {"promotion": "Autumn Price Drop", "start": "14 September 2026", "end": "04 October 2026", "product": "Fruit & Nut Mix 150g", "units": "432", "rate": null, "amount": "172.80"}
+      ]
+    },
+    {
+      "file": "invoice-09.pdf",
+      "issuer": "MARLOW & PIKE WHOLESALE",
+      "invoice_number": "MPW854489",
+      "invoice_date": "07 November 2026",
+      "currency": "GBP",
+      "net_total": "4,375.20",
+      "vat_label": "VAT 20%",
+      "vat": "875.04",
+      "gross_total": "5,250.24",
+      "lines": [
+        {"promotion": "Lunchbox Savers", "start": "07 September 2026", "end": "20 September 2026", "product": "Berry Crunch Bar 6 pack", "units": "3948", "rate": null, "amount": "789.60"},
+        {"promotion": "Lunchbox Savers", "start": "07 September 2026", "end": "20 September 2026", "product": "Oat & Honey Bar 6 pack", "units": "3288", "rate": null, "amount": "986.40"},
+        {"promotion": "Lunchbox Savers", "start": "07 September 2026", "end": "20 September 2026", "product": "Fruit & Nut Mix 150g", "units": "1188", "rate": null, "amount": "356.40"},
+        {"promotion": "Half Term Multibuy", "start": "19 October 2026", "end": "01 November 2026", "product": "Berry Crunch Bar 6 pack", "units": "4668", "rate": null, "amount": "1,400.40"},
+        {"promotion": "Half Term Multibuy", "start": "19 October 2026", "end": "01 November 2026", "product": "Peanut Butter Bites 120g", "units": "4212", "rate": null, "amount": "842.40"}
+      ]
+    },
+    {
+      "file": "invoice-10.pdf",
+      "issuer": "Orchard Lane Grocers",
+      "invoice_number": "OLG/613941",
+      "invoice_date": "13 November 2026",
+      "currency": "£",
+      "net_total": "3,380.40",
+      "vat_label": "VAT",
+      "vat": "676.08",
+      "gross_total": "4,056.48",
+      "lines": [
+        {"promotion": "Bonfire Night Feature", "start": "26/10/26", "end": "4/11/26", "product": "Apple Crisps 40g", "units": "3,948", "rate": null, "amount": "1,579.20"},
+        {"promotion": "Bonfire Night Feature", "start": "26/10/26", "end": "4/11/26", "product": "Granola Pot 300g", "units": "2,460", "rate": null, "amount": "1,230.00"},
+        {"promotion": "Bonfire Night Feature", "start": "26/10/26", "end": "4/11/26", "product": "Fruit & Nut Mix 150g", "units": "2,856", "rate": null, "amount": "571.20"}
+      ]
+    },
+    {
+      "file": "invoice-11.pdf",
+      "issuer": "Tidewell Co-operative",
+      "invoice_number": "TC-INV-217006",
+      "invoice_date": "07-Nov-26",
+      "currency": "GBP",
+      "net_total": "1,542.60",
+      "vat_label": "VAT GBP",
+      "vat": "308.52",
+      "gross_total": "1,851.12",
+      "lines": [
+        {"promotion": "Bonfire Night Feature", "start": "26-Oct-26", "end": "04-Nov-26", "product": "Berry Crunch Bar 6 pack", "units": "2652", "rate": null, "amount": "663.00"},
+        {"promotion": "Bonfire Night Feature", "start": "26-Oct-26", "end": "04-Nov-26", "product": "Apple Crisps 40g", "units": "3036", "rate": null, "amount": "607.20"},
+        {"promotion": "Bonfire Night Feature", "start": "26-Oct-26", "end": "04-Nov-26", "product": "Dark Chocolate Rice Cakes", "units": "552", "rate": null, "amount": "110.40"},
+        {"promotion": "Bonfire Night Feature", "start": "26-Oct-26", "end": "04-Nov-26", "product": "Peanut Butter Bites 120g", "units": "540", "rate": null, "amount": "162.00"}
+      ]
+    },
+    {
+      "file": "invoice-12.pdf",
+      "issuer": "KESTREL MARKETS PLC",
+      "invoice_number": "KM-301768",
+      "invoice_date": "2026-10-27",
+      "currency": null,
+      "net_total": "2,217.60",
+      "vat_label": "VAT at 20%",
+      "vat": "443.52",
+      "gross_total": "2,661.12",
+      "lines": [
+        {"promotion": "Meal Deal Add-on", "start": "2026-09-21", "end": "2026-10-18", "product": "Fruit & Nut Mix 150g", "units": "3,024", "rate": "0.30", "amount": "907.20"},
+        {"promotion": "Meal Deal Add-on", "start": "2026-09-21", "end": "2026-10-18", "product": "Dark Chocolate Rice Cakes", "units": "3,276", "rate": "0.40", "amount": "1,310.40"}
+      ]
+    },
+    {
+      "file": "invoice-13.pdf",
+      "issuer": "Tidewell Co-operative",
+      "invoice_number": "TC-INV-305904",
+      "invoice_date": "07-Oct-26",
+      "currency": "GBP",
+      "net_total": "7,518.00",
+      "vat_label": "VAT GBP",
+      "vat": "1,503.60",
+      "gross_total": "9,021.60",
+      "lines": [
+        {"promotion": "Autumn Price Drop", "start": "14-Sep-26", "end": "04-Oct-26", "product": "Oat & Honey Bar 6 pack", "units": "3480", "rate": null, "amount": "522.00"},
+        {"promotion": "Autumn Price Drop", "start": "14-Sep-26", "end": "04-Oct-26", "product": "Apple Crisps 40g", "units": "3924", "rate": null, "amount": "1,569.60"},
+        {"promotion": "Autumn Price Drop", "start": "14-Sep-26", "end": "04-Oct-26", "product": "Sea Salt Popcorn 80g", "units": "4572", "rate": null, "amount": "1,828.80"},
+        {"promotion": "Autumn Price Drop", "start": "14-Sep-26", "end": "04-Oct-26", "product": "Dark Chocolate Rice Cakes", "units": "1464", "rate": null, "amount": "585.60"},
+        {"promotion": "Back to School 3 for 2", "start": "31-Aug-26", "end": "13-Sep-26", "product": "Apple Crisps 40g", "units": "2592", "rate": null, "amount": "1,296.00"},
+        {"promotion": "Back to School 3 for 2", "start": "31-Aug-26", "end": "13-Sep-26", "product": "Peanut Butter Bites 120g", "units": "3432", "rate": null, "amount": "1,716.00"}
+      ]
+    }
+  ]
+}

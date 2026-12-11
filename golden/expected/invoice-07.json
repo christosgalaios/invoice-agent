@@ -1,0 +1,191 @@
+{
+  "file": "invoice-07.pdf",
+  "header_raw": {
+    "issuer": "MARLOW & PIKE WHOLESALE",
+    "invoice_number": "MPW280526",
+    "invoice_date": "05 November 2026",
+    "currency": "GBP",
+    "net_total": "4,494.60",
+    "vat_label": "VAT 20%",
+    "vat": "898.92",
+    "gross_total": "5,393.52"
+  },
+  "header_parsed": {
+    "supplier": "MARLOW & PIKE WHOLESALE",
+    "supplier_note": "Taken as the issuing retailer. Open client question: which party the template's Supplier column means.",
+    "invoice_number": "MPW280526",
+    "invoice_date": "2026-11-05",
+    "currency": "GBP",
+    "net_total": "4494.60",
+    "vat": "898.92",
+    "gross_total": "5393.52"
+  },
+  "computed": {
+    "lines_add_up_to": "4494.60",
+    "vat_at_rate": "898.92",
+    "vat_rate_used": "0.2",
+    "vat_rate_source": "stated on invoice"
+  },
+  "lines": [
+    {
+      "raw": {
+        "promotion": "Half Term Multibuy",
+        "start": "19 October 2026",
+        "end": "01 November 2026",
+        "product": "Berry Crunch Bar 6 pack",
+        "units": "2328",
+        "rate": null,
+        "amount": "698.40"
+      },
+      "parsed": {
+        "promotion": "Half Term Multibuy",
+        "product": "Berry Crunch Bar 6 pack",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "units": 2328,
+        "rate": null,
+        "amount": "698.40",
+        "implied_rate_per_unit": "0.30"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Half Term Multibuy",
+        "start": "19 October 2026",
+        "end": "01 November 2026",
+        "product": "Fruit & Nut Mix 150g",
+        "units": "4284",
+        "rate": null,
+        "amount": "1,713.60"
+      },
+      "parsed": {
+        "promotion": "Half Term Multibuy",
+        "product": "Fruit & Nut Mix 150g",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "units": 4284,
+        "rate": null,
+        "amount": "1713.60",
+        "implied_rate_per_unit": "0.40"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Half Term Multibuy",
+        "start": "19 October 2026",
+        "end": "01 November 2026",
+        "product": "Oat & Honey Bar 6 pack",
+        "units": "972",
+        "rate": null,
+        "amount": "486.00"
+      },
+      "parsed": {
+        "promotion": "Half Term Multibuy",
+        "product": "Oat & Honey Bar 6 pack",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "units": 972,
+        "rate": null,
+        "amount": "486.00",
+        "implied_rate_per_unit": "0.50"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Half Term Multibuy",
+        "start": "19 October 2026",
+        "end": "01 November 2026",
+        "product": "Granola Pot 300g",
+        "units": "2076",
+        "rate": null,
+        "amount": "519.00"
+      },
+      "parsed": {
+        "promotion": "Half Term Multibuy",
+        "product": "Granola Pot 300g",
+        "start": "2026-10-19",
+        "end": "2026-11-01",
+        "units": 2076,
+        "rate": null,
+        "amount": "519.00",
+        "implied_rate_per_unit": "0.25"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Autumn Price Drop",
+        "start": "14 September 2026",
+        "end": "04 October 2026",
+        "product": "Apple Crisps 40g",
+        "units": "3300",
+        "rate": null,
+        "amount": "660.00"
+      },
+      "parsed": {
+        "promotion": "Autumn Price Drop",
+        "product": "Apple Crisps 40g",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "units": 3300,
+        "rate": null,
+        "amount": "660.00",
+        "implied_rate_per_unit": "0.20"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Autumn Price Drop",
+        "start": "14 September 2026",
+        "end": "04 October 2026",
+        "product": "Oat & Honey Bar 6 pack",
+        "units": "612",
+        "rate": null,
+        "amount": "244.80"
+      },
+      "parsed": {
+        "promotion": "Autumn Price Drop",
+        "product": "Oat & Honey Bar 6 pack",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "units": 612,
+        "rate": null,
+        "amount": "244.80",
+        "implied_rate_per_unit": "0.40"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Autumn Price Drop",
+        "start": "14 September 2026",
+        "end": "04 October 2026",
+        "product": "Fruit & Nut Mix 150g",
+        "units": "432",
+        "rate": null,
+        "amount": "172.80"
+      },
+      "parsed": {
+        "promotion": "Autumn Price Drop",
+        "product": "Fruit & Nut Mix 150g",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "units": 432,
+        "rate": null,
+        "amount": "172.80",
+        "implied_rate_per_unit": "0.40"
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "possible_double_claim",
+      "reason": "line 1: MARLOW & PIKE WHOLESALE / Half Term Multibuy / Berry Crunch Bar 6 pack / 2026-10-19 to 2026-11-01 claimed on lines [('invoice-07.pdf', 1), ('invoice-09.pdf', 4)]"
+    }
+  ],
+  "needs_person": true,
+  "provenance": {
+    "visual_channel": "Claude (claude-opus-5-5) reading golden/artifacts/png at 200 dpi",
+    "python_channel": "pypdf text layer, golden/artifacts/text",
+    "built_by": "golden/tools/build_golden.py",
+    "status": "Claude-generated golden standard, accepted by the owner on 2026-12-07 without a human key"
+  }
+}

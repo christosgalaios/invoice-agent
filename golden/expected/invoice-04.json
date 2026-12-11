@@ -1,0 +1,107 @@
+{
+  "file": "invoice-04.pdf",
+  "header_raw": {
+    "issuer": "KESTREL MARKETS PLC",
+    "invoice_number": "KM-319769",
+    "invoice_date": "2026-10-10",
+    "currency": null,
+    "net_total": "1,536.00",
+    "vat_label": "VAT at 20%",
+    "vat": "307.20",
+    "gross_total": "1,843.20"
+  },
+  "header_parsed": {
+    "supplier": "KESTREL MARKETS PLC",
+    "supplier_note": "Taken as the issuing retailer. Open client question: which party the template's Supplier column means.",
+    "invoice_number": "KM-319769",
+    "invoice_date": "2026-10-10",
+    "currency": null,
+    "net_total": "1536.00",
+    "vat": "307.20",
+    "gross_total": "1843.20"
+  },
+  "computed": {
+    "lines_add_up_to": "1536.00",
+    "vat_at_rate": "307.20",
+    "vat_rate_used": "0.2",
+    "vat_rate_source": "stated on invoice"
+  },
+  "lines": [
+    {
+      "raw": {
+        "promotion": "Autumn Price Drop",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "product": "Granola Pot 300g",
+        "units": "4,560",
+        "rate": "0.15",
+        "amount": "684.00"
+      },
+      "parsed": {
+        "promotion": "Autumn Price Drop",
+        "product": "Granola Pot 300g",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "units": 4560,
+        "rate": "0.15",
+        "amount": "684.00",
+        "implied_rate_per_unit": "0.15"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Autumn Price Drop",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "product": "Berry Crunch Bar 6 pack",
+        "units": "756",
+        "rate": "0.20",
+        "amount": "151.20"
+      },
+      "parsed": {
+        "promotion": "Autumn Price Drop",
+        "product": "Berry Crunch Bar 6 pack",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "units": 756,
+        "rate": "0.20",
+        "amount": "151.20",
+        "implied_rate_per_unit": "0.20"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Autumn Price Drop",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "product": "Fruit & Nut Mix 150g",
+        "units": "1,752",
+        "rate": "0.40",
+        "amount": "700.80"
+      },
+      "parsed": {
+        "promotion": "Autumn Price Drop",
+        "product": "Fruit & Nut Mix 150g",
+        "start": "2026-09-14",
+        "end": "2026-10-04",
+        "units": 1752,
+        "rate": "0.40",
+        "amount": "700.80",
+        "implied_rate_per_unit": "0.40"
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "currency_missing",
+      "reason": "no currency printed on the document; not assumed"
+    }
+  ],
+  "needs_person": true,
+  "provenance": {
+    "visual_channel": "Claude (claude-opus-5-5) reading golden/artifacts/png at 200 dpi",
+    "python_channel": "pypdf text layer, golden/artifacts/text",
+    "built_by": "golden/tools/build_golden.py",
+    "status": "Claude-generated golden standard, accepted by the owner on 2026-12-07 without a human key"
+  }
+}

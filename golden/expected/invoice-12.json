@@ -1,0 +1,86 @@
+{
+  "file": "invoice-12.pdf",
+  "header_raw": {
+    "issuer": "KESTREL MARKETS PLC",
+    "invoice_number": "KM-301768",
+    "invoice_date": "2026-10-27",
+    "currency": null,
+    "net_total": "2,217.60",
+    "vat_label": "VAT at 20%",
+    "vat": "443.52",
+    "gross_total": "2,661.12"
+  },
+  "header_parsed": {
+    "supplier": "KESTREL MARKETS PLC",
+    "supplier_note": "Taken as the issuing retailer. Open client question: which party the template's Supplier column means.",
+    "invoice_number": "KM-301768",
+    "invoice_date": "2026-10-27",
+    "currency": null,
+    "net_total": "2217.60",
+    "vat": "443.52",
+    "gross_total": "2661.12"
+  },
+  "computed": {
+    "lines_add_up_to": "2217.60",
+    "vat_at_rate": "443.52",
+    "vat_rate_used": "0.2",
+    "vat_rate_source": "stated on invoice"
+  },
+  "lines": [
+    {
+      "raw": {
+        "promotion": "Meal Deal Add-on",
+        "start": "2026-09-21",
+        "end": "2026-10-18",
+        "product": "Fruit & Nut Mix 150g",
+        "units": "3,024",
+        "rate": "0.30",
+        "amount": "907.20"
+      },
+      "parsed": {
+        "promotion": "Meal Deal Add-on",
+        "product": "Fruit & Nut Mix 150g",
+        "start": "2026-09-21",
+        "end": "2026-10-18",
+        "units": 3024,
+        "rate": "0.30",
+        "amount": "907.20",
+        "implied_rate_per_unit": "0.30"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Meal Deal Add-on",
+        "start": "2026-09-21",
+        "end": "2026-10-18",
+        "product": "Dark Chocolate Rice Cakes",
+        "units": "3,276",
+        "rate": "0.40",
+        "amount": "1,310.40"
+      },
+      "parsed": {
+        "promotion": "Meal Deal Add-on",
+        "product": "Dark Chocolate Rice Cakes",
+        "start": "2026-09-21",
+        "end": "2026-10-18",
+        "units": 3276,
+        "rate": "0.40",
+        "amount": "1310.40",
+        "implied_rate_per_unit": "0.40"
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "currency_missing",
+      "reason": "no currency printed on the document; not assumed"
+    }
+  ],
+  "needs_person": true,
+  "provenance": {
+    "visual_channel": "Claude (claude-opus-5-5) reading golden/artifacts/png at 200 dpi",
+    "python_channel": "pypdf text layer, golden/artifacts/text",
+    "built_by": "golden/tools/build_golden.py",
+    "status": "Claude-generated golden standard, accepted by the owner on 2026-12-07 without a human key"
+  }
+}

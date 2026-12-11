@@ -1,0 +1,86 @@
+{
+  "file": "invoice-03.pdf",
+  "header_raw": {
+    "issuer": "Orchard Lane Grocers",
+    "invoice_number": "OLG/404806",
+    "invoice_date": "19 September 2026",
+    "currency": "£",
+    "net_total": "1,452.00",
+    "vat_label": "VAT",
+    "vat": "290.40",
+    "gross_total": "1,742.40"
+  },
+  "header_parsed": {
+    "supplier": "Orchard Lane Grocers",
+    "supplier_note": "Taken as the issuing retailer. Open client question: which party the template's Supplier column means.",
+    "invoice_number": "OLG/404806",
+    "invoice_date": "2026-09-19",
+    "currency": "£",
+    "net_total": "1452.00",
+    "vat": "290.40",
+    "gross_total": "1742.40"
+  },
+  "computed": {
+    "lines_add_up_to": "1452.00",
+    "vat_at_rate": "290.40",
+    "vat_rate_used": "0.20",
+    "vat_rate_source": "not stated; UK standard 20% assumed for the check only"
+  },
+  "lines": [
+    {
+      "raw": {
+        "promotion": "Back to School 3 for 2",
+        "start": "31/8/26",
+        "end": "13/9/26",
+        "product": "Fruit & Nut Mix 150g",
+        "units": "2,556",
+        "rate": null,
+        "amount": "1,022.40"
+      },
+      "parsed": {
+        "promotion": "Back to School 3 for 2",
+        "product": "Fruit & Nut Mix 150g",
+        "start": "2026-08-31",
+        "end": "2026-09-13",
+        "units": 2556,
+        "rate": null,
+        "amount": "1022.40",
+        "implied_rate_per_unit": "0.40"
+      }
+    },
+    {
+      "raw": {
+        "promotion": "Back to School 3 for 2",
+        "start": "31/8/26",
+        "end": "13/9/26",
+        "product": "Sea Salt Popcorn 80g",
+        "units": "2,148",
+        "rate": null,
+        "amount": "429.60"
+      },
+      "parsed": {
+        "promotion": "Back to School 3 for 2",
+        "product": "Sea Salt Popcorn 80g",
+        "start": "2026-08-31",
+        "end": "2026-09-13",
+        "units": 2148,
+        "rate": null,
+        "amount": "429.60",
+        "implied_rate_per_unit": "0.20"
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "not_an_invoice",
+      "reason": "client ruling 2026-12-11: claims cannot be processed; it has to be an invoice, so a claim goes to a person"
+    }
+  ],
+  "needs_person": true,
+  "provenance": {
+    "visual_channel": "Claude (claude-opus-5-5) reading golden/artifacts/png at 200 dpi",
+    "python_channel": "pypdf text layer, golden/artifacts/text",
+    "built_by": "golden/tools/build_golden.py",
+    "status": "Claude-generated golden standard, accepted by the owner on 2026-12-07 without a human key"
+  }
+}

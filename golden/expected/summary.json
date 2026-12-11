@@ -1,0 +1,163 @@
+{
+  "invoices": [
+    {
+      "file": "invoice-01.pdf",
+      "supplier": "MARLOW & PIKE WHOLESALE",
+      "invoice_number": "MPW947134",
+      "lines": 4,
+      "lines_add_up_to": "2575.20",
+      "invoice_says": "2575.20",
+      "needs_person": false,
+      "flag_codes": []
+    },
+    {
+      "file": "invoice-02.pdf",
+      "supplier": "Tidewell Co-operative",
+      "invoice_number": "TC-INV-783224",
+      "lines": 6,
+      "lines_add_up_to": "4392.60",
+      "invoice_says": "4392.60",
+      "needs_person": true,
+      "flag_codes": [
+        "possible_double_claim",
+        "rate_differs_across_invoices"
+      ]
+    },
+    {
+      "file": "invoice-03.pdf",
+      "supplier": "Orchard Lane Grocers",
+      "invoice_number": "OLG/404806",
+      "lines": 2,
+      "lines_add_up_to": "1452.00",
+      "invoice_says": "1452.00",
+      "needs_person": true,
+      "flag_codes": [
+        "not_an_invoice"
+      ]
+    },
+    {
+      "file": "invoice-04.pdf",
+      "supplier": "KESTREL MARKETS PLC",
+      "invoice_number": "KM-319769",
+      "lines": 3,
+      "lines_add_up_to": "1536.00",
+      "invoice_says": "1536.00",
+      "needs_person": true,
+      "flag_codes": [
+        "currency_missing"
+      ]
+    },
+    {
+      "file": "invoice-05.pdf",
+      "supplier": "KESTREL MARKETS PLC",
+      "invoice_number": "KM-346006",
+      "lines": 4,
+      "lines_add_up_to": "1997.40",
+      "invoice_says": "1997.40",
+      "needs_person": true,
+      "flag_codes": [
+        "currency_missing"
+      ]
+    },
+    {
+      "file": "invoice-06.pdf",
+      "supplier": "Dovecote Stores Ltd",
+      "invoice_number": "DS/2026/303470",
+      "lines": 3,
+      "lines_add_up_to": "2746.80",
+      "invoice_says": "2746.80",
+      "needs_person": true,
+      "flag_codes": [
+        "currency_missing"
+      ]
+    },
+    {
+      "file": "invoice-07.pdf",
+      "supplier": "MARLOW & PIKE WHOLESALE",
+      "invoice_number": "MPW280526",
+      "lines": 7,
+      "lines_add_up_to": "4494.60",
+      "invoice_says": "4494.60",
+      "needs_person": true,
+      "flag_codes": [
+        "possible_double_claim"
+      ]
+    },
+    {
+      "file": "invoice-09.pdf",
+      "supplier": "MARLOW & PIKE WHOLESALE",
+      "invoice_number": "MPW854489",
+      "lines": 5,
+      "lines_add_up_to": "4375.20",
+      "invoice_says": "4375.20",
+      "needs_person": true,
+      "flag_codes": [
+        "possible_double_claim"
+      ]
+    },
+    {
+      "file": "invoice-10.pdf",
+      "supplier": "Orchard Lane Grocers",
+      "invoice_number": "OLG/613941",
+      "lines": 3,
+      "lines_add_up_to": "3380.40",
+      "invoice_says": "3380.40",
+      "needs_person": true,
+      "flag_codes": [
+        "not_an_invoice"
+      ]
+    },
+    {
+      "file": "invoice-11.pdf",
+      "supplier": "Tidewell Co-operative",
+      "invoice_number": "TC-INV-217006",
+      "lines": 4,
+      "lines_add_up_to": "1542.60",
+      "invoice_says": "1542.60",
+      "needs_person": true,
+      "flag_codes": [
+        "possible_double_claim",
+        "rate_differs_across_invoices"
+      ]
+    },
+    {
+      "file": "invoice-12.pdf",
+      "supplier": "KESTREL MARKETS PLC",
+      "invoice_number": "KM-301768",
+      "lines": 2,
+      "lines_add_up_to": "2217.60",
+      "invoice_says": "2217.60",
+      "needs_person": true,
+      "flag_codes": [
+        "currency_missing"
+      ]
+    },
+    {
+      "file": "invoice-13.pdf",
+      "supplier": "Tidewell Co-operative",
+      "invoice_number": "TC-INV-305904",
+      "lines": 6,
+      "lines_add_up_to": "7518.00",
+      "invoice_says": "7518.00",
+      "needs_person": false,
+      "flag_codes": []
+    }
+  ],
+  "cross_invoice_findings": [
+    {
+      "code": "possible_double_claim",
+      "detail": "Tidewell Co-operative / Bonfire Night Feature / Apple Crisps 40g / 2026-10-26 to 2026-11-04 claimed on lines [('invoice-02.pdf', 4), ('invoice-11.pdf', 2)]"
+    },
+    {
+      "code": "possible_double_claim",
+      "detail": "MARLOW & PIKE WHOLESALE / Half Term Multibuy / Berry Crunch Bar 6 pack / 2026-10-19 to 2026-11-01 claimed on lines [('invoice-07.pdf', 1), ('invoice-09.pdf', 4)]"
+    },
+    {
+      "code": "rate_differs_across_invoices",
+      "detail": "Tidewell Co-operative / Bonfire Night Feature / Apple Crisps 40g: implied rate per unit differs across invoices invoice-02.pdf line 4 = 0.40, invoice-11.pdf line 2 = 0.20"
+    }
+  ],
+  "file_number_gaps": [
+    8
+  ]
+}

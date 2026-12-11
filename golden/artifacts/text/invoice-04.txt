@@ -1,0 +1,15 @@
+KESTREL MARKETS PLC
+PROMOTIONAL FUNDING INVOICE
+Bill to: Brightwell Foods Ltd
+Invoice No: KM-319769
+Invoice Date: 2026-10-10
+Promotion: Autumn Price Drop
+Promotion period: 2026-09-14 to 2026-10-04
+Line Description Units Rate Amount
+001 Granola Pot 300g 4,560 0.15 684.00
+002 Berry Crunch Bar 6 pack 756 0.20 151.20
+003 Fruit & Nut Mix 150g 1,752 0.40 700.80
+Net total 1,536.00
+VAT at 20% 307.20
+Total due 1,843.20
+Made-up document for demonstration. Not a real invoice.
